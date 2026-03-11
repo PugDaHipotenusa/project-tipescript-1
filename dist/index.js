@@ -55,4 +55,7 @@ console.log("=== MEDIÇÃO 4 ===");
 console.log(exibirMedicao(medicao4));
 console.log("=== MEDIÇÃO 5 ===");
 console.log(exibirMedicao(medicao5));
+function listarPorSensor(medicoes, sensor) {
+    return medicoes.filter((m) => m.sensor.id === sensor.id);
+}
 export {};
